@@ -1,6 +1,34 @@
 {
-  "lastUpdated": "2026-09-19T06:30:00.000Z",
+  "lastUpdated": "2026-11-25T08:18:51.207571Z",
   "items": [
+    {
+      "id": "efp-s2k-gingival-diseases-enlargement-2026",
+      "slug": "efp-s2k-gingival-diseases-enlargement-2026",
+      "titleIt": "Linea guida EFP S2k: malattie gengivali non indotte da placca e ingrandimenti gengivali",
+      "titleEn": "EFP S2k guideline: non-dental biofilm-induced gingival diseases and gingival enlargement",
+      "blurbIt": "Prima linea guida EFP su queste condizioni rare: gestione nei centri specialistici, invio urgente se si sospetta una neoplasia, terapia dell'infiammazione da placca utile nella maggior parte dei casi; negli ingrandimenti gengivali approccio medico, chirurgia riservata ai casi che non rispondono.",
+      "blurbEn": "The first EFP guideline on these rare conditions: management in specialist centres, urgent referral when malignancy is suspected, treating biofilm-induced inflammation helps in most cases; gingival enlargement is managed medically, with surgery reserved for non-responsive cases.",
+      "source": "J Clin Periodontol / EFP",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43059581/",
+      "kind": "guideline",
+      "publishedAt": "2026-11-20",
+      "fetchedAt": "2026-11-23T12:41:26.149236Z",
+      "pmid": "43059581"
+    },
+    {
+      "id": "cn-consensus-perio-medically-compromised-2026",
+      "slug": "cn-consensus-perio-medically-compromised-2026",
+      "titleIt": "Consensus di esperti cinesi sulla gestione parodontale del paziente con patologie sistemiche",
+      "titleEn": "Chinese expert consensus on periodontal management of medically compromised patients",
+      "blurbIt": "Documento di consenso multidisciplinare (parodontologi, endocrinologi, cardiologi, ginecologi, pneumologi) che sintetizza la relazione bidirezionale tra parodontite e malattie sistemiche e propone raccomandazioni per una gestione parodontale sicura nel paziente con multimorbidità.",
+      "blurbEn": "A multidisciplinary consensus (periodontists, endocrinologists, cardiologists, gynaecologists, pulmonologists) summarising the two-way link between periodontitis and systemic disease and proposing recommendations for safe periodontal care in multimorbid patients.",
+      "source": "Int J Oral Sci",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43064699/",
+      "kind": "consensus",
+      "publishedAt": "2026-11-20",
+      "fetchedAt": "2026-11-23T12:41:26.149236Z",
+      "pmid": "43064699"
+    },
     {
       "id": "efp-s2k-acute-periodontal-2026",
       "slug": "efp-s2k-acute-periodontal-2026",
