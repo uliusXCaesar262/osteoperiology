@@ -26,6 +26,14 @@ export default function Footer({ dict, lang }: FooterProps) {
             <a href="https://dentipiu.it" target="_blank" rel="noopener noreferrer">
               dentipiu.it
             </a>
+            {" · "}
+            <a
+              href={lang === "it" ? "https://breathingarch.com/" : "https://breathingarch.com/en/"}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              breathingarch.com
+            </a>
           </p>
         </div>
 
