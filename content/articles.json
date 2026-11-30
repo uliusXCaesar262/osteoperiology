@@ -1,6 +1,112 @@
 {
-  "lastUpdated": "2026-11-25T08:18:51.207571Z",
+  "lastUpdated": "2026-11-30T17:50:46.124121Z",
   "articles": [
+    {
+      "pmid": "43098177",
+      "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study.",
+      "titleIt": "Sopravvivenza degli impianti corti (6 mm) rispetto a impianti di lunghezza standard appaiati: studio di coorte retrospettivo nazionale con propensity matching",
+      "authors": [
+        "Haim D",
+        "Better H",
+        "Meinster I"
+      ],
+      "journal": "Journal of clinical periodontology",
+      "pubDate": "2026 Nov 26",
+      "doi": "10.1111/jcpe.70234",
+      "abstractText": "AIM: To compare implant survival of short dental implants (6 mm) with propensity-matched standard-length implants in a nationwide real-world dental network.\n\nMATERIALS AND METHODS: This retrospective cohort study of electronic health records propensity-matched each 6-mm implant 1:2 to standard-length implants, exactly on FDI tooth code and smoking. Kaplan-Meier and matched-set Cox analyses were performed overall and exploratorily within jaw and augmentation strata.\n\nRESULTS: The cohort comprised 189 implants of 6 mm and 378 standard-length implants (20 and 10 failures). Five-year survival was 90.0% versus 97.4%. In the pooled primary Cox model, the failure hazard was higher for 6-mm implants (HR 4.65; 95% CI: 2.18-9.89; p < 0.001), with 16 of 20 failures within the first year. The association was statistically significant in the posterior mandible without recorded augmentation (HR 10.52; 95% CI: 1.50-73.84; p = 0.018), but no statistically significant difference was detected with concurrent augmentation (HR 2.00; 95% CI: 0.22-17.89; p = 0.535); maxillary subgroups were too small for inference.\n\nCONCLUSION: Overall, 6-mm implants had a higher failure hazard, concentrated in the first year. This prognostic association was statistically significant in the posterior mandible without recorded augmentation but not in augmented mandibular comparisons, and not assessable in the maxilla.",
+      "summaryEn": "Short implants are meant to spare the patient a vertical augmentation or a sinus lift. Controlled trials have made them look like a fair trade. The question here is what happens outside the trial, in everyday practice.\n\nThe authors used electronic health records from Maccabi-Dent, a nationwide Israeli dental network. Each 6-mm implant was matched 1:2 by propensity score to standard-length implants, with an exact match on tooth position (FDI code) and smoking. They compared survival with Kaplan-Meier curves and matched-set Cox models, overall and, as an exploratory step, by jaw and by whether an augmentation was recorded.\n\nThe cohort included 189 implants of 6 mm and 378 standard-length implants, with 20 and 10 failures respectively. Five-year survival was 90.0% for short implants and 97.4% for standard ones. In the pooled Cox model the failure hazard was more than four times higher for 6-mm implants (HR 4.65; 95% CI 2.18-9.89). The timing is the striking part: 16 of the 20 short-implant failures occurred within the first year, which points to early loss of integration rather than late biological decline.\n\nThe subgroups sharpen the picture without settling it. In the posterior mandible with no recorded augmentation the difference was statistically significant (HR 10.52; 95% CI 1.50-73.84), with a very wide interval. When augmentation was done at the same time, no significant difference was detected (HR 2.00; 95% CI 0.22-17.89), but that comparison is underpowered. Maxillary subgroups were too small for any inference.\n\nThe design has the usual limits of registry data: it is retrospective, it depends on what was recorded in the chart, and residual confounding is possible (bone quality, primary stability, operator experience and loading protocol are not described in the abstract). The absolute numbers are small, and wide confidence intervals call for caution.\n\nClinical relevance: in this real-world network, 6-mm implants failed more often than matched standard-length ones, mostly in the first year. That does not cancel the evidence from controlled studies, but it suggests that outside ideal conditions the margin for error with a short implant is narrower. Patient selection, primary stability and the early healing phase deserve extra attention, and patients should hear an honest estimate of the trade-off before choosing the short implant over augmentation.",
+      "summaryIt": "Gli impianti corti servono a risparmiare al paziente un aumento verticale o un rialzo del seno. Negli studi controllati sono sembrati un buon compromesso. Qui la domanda è un'altra: cosa succede fuori dalla sperimentazione, nella pratica di tutti i giorni.\n\nGli autori hanno usato le cartelle cliniche elettroniche di Maccabi-Dent, una rete odontoiatrica nazionale israeliana. Ogni impianto da 6 mm è stato appaiato 1:2, con propensity score, a impianti di lunghezza standard, con corrispondenza esatta per posizione del dente (codice FDI) e fumo. La sopravvivenza è stata confrontata con curve di Kaplan-Meier e modelli di Cox per set appaiati, nel complesso e, in via esplorativa, per arcata e per presenza di un aumento osseo registrato.\n\nLa coorte comprendeva 189 impianti da 6 mm e 378 impianti standard, con 20 e 10 fallimenti. La sopravvivenza a 5 anni è stata del 90,0% per gli impianti corti e del 97,4% per quelli standard. Nel modello di Cox complessivo il rischio di fallimento è risultato più che quadruplo con gli impianti da 6 mm (HR 4,65; IC 95% 2,18-9,89). Il dato più interessante è il quando: 16 dei 20 fallimenti degli impianti corti sono avvenuti entro il primo anno, il che fa pensare a una mancata osteointegrazione precoce più che a un cedimento biologico tardivo.\n\nI sottogruppi precisano il quadro senza chiuderlo. Nella mandibola posteriore senza aumento registrato la differenza è risultata significativa (HR 10,52; IC 95% 1,50-73,84), con un intervallo molto ampio. Con un aumento osseo contestuale non è emersa una differenza significativa (HR 2,00; IC 95% 0,22-17,89), ma il confronto ha poca potenza. I sottogruppi mascellari erano troppo piccoli per qualsiasi conclusione.\n\nIl disegno ha i limiti tipici dei dati di registro: è retrospettivo, dipende da ciò che è stato annotato in cartella e non esclude confondenti residui (qualità ossea, stabilità primaria, esperienza dell'operatore e protocollo di carico non sono descritti nell'abstract). I numeri assoluti sono piccoli e gli intervalli di confidenza ampi impongono prudenza.\n\nRilevanza clinica: in questa rete reale gli impianti da 6 mm sono falliti più spesso di quelli standard appaiati, soprattutto nel primo anno. Questo non cancella le prove degli studi controllati, ma suggerisce che fuori dalle condizioni ideali il margine di errore con un impianto corto è più stretto. Selezione del paziente, stabilità primaria e fase di guarigione iniziale meritano un'attenzione in più, e il paziente va informato con onestà sul compromesso prima di preferire l'impianto corto all'aumento osseo.",
+      "tagsEn": [
+        "short implants",
+        "6 mm implants",
+        "implant survival",
+        "propensity score matching",
+        "posterior mandible",
+        "early implant failure",
+        "real-world evidence"
+      ],
+      "tagsIt": [
+        "impianti corti",
+        "impianti da 6 mm",
+        "sopravvivenza implantare",
+        "propensity score",
+        "mandibola posteriore",
+        "fallimento implantare precoce",
+        "dati del mondo reale"
+      ],
+      "editorialTitleEn": "6 mm implants in everyday practice: more failures, mostly in the first year",
+      "editorialTitleIt": "Impianti da 6 mm nella pratica reale: più fallimenti, quasi tutti nel primo anno",
+      "takeawaysEn": [
+        "In this nationwide network, 5-year survival was 90.0% for 6-mm implants and 97.4% for matched standard-length implants (HR 4.65).",
+        "16 of the 20 short-implant failures occurred within the first year, suggesting early loss of integration.",
+        "The difference was significant in the posterior mandible without recorded augmentation; with concurrent augmentation, and in the maxilla, the data were too limited to conclude."
+      ],
+      "takeawaysIt": [
+        "In questa rete nazionale la sopravvivenza a 5 anni è stata del 90,0% per gli impianti da 6 mm e del 97,4% per gli impianti standard appaiati (HR 4,65).",
+        "16 dei 20 fallimenti degli impianti corti sono avvenuti entro il primo anno: un segnale di mancata osteointegrazione precoce.",
+        "La differenza è risultata significativa nella mandibola posteriore senza aumento registrato; con aumento contestuale e nel mascellare i dati erano troppo scarsi per concludere."
+      ],
+      "whyItMattersEn": "Outside controlled trials, short implants appear to leave a smaller margin for error, especially during early healing: a point worth weighing, and sharing with the patient, when choosing between a short implant and augmentation.",
+      "whyItMattersIt": "Fuori dagli studi controllati l'impianto corto sembra lasciare un margine di errore più stretto, soprattutto nella guarigione iniziale: un elemento da pesare, e da condividere con il paziente, quando si sceglie tra impianto corto e aumento osseo.",
+      "clinicalNoteIt": "Gli impianti più corti sono un ottimo ausilio. È logico aspettarsi una percentuale di fallimento più alta. E poi, questo dipende da moltissime variabili. Una volta si diceva che gli impianti dovevano essere lunghi almeno 10mm. Ma questo non è sempre possibile. E non sempre si può rigenerare.",
+      "slug": "survival-of-short-dental-implants-6-mm-versus-matched-standard-length-implants-a-43098177",
+      "fetchedAt": "2026-11-30T10:36:11.018881Z",
+      "url": "https://doi.org/10.1111/jcpe.70234"
+    },
+    {
+      "pmid": "43070345",
+      "title": "Solid platelet-rich fibrin versus connective tissue graft for root coverage procedures: An updated systematic review and meta-analysis.",
+      "titleIt": "Fibrina ricca di piastrine solida o innesto di tessuto connettivo nel ricoprimento radicolare: revisione sistematica e meta-analisi aggiornata",
+      "authors": [
+        "Pacer M",
+        "Colognese MRV",
+        "Jassniker VB"
+      ],
+      "journal": "Journal of periodontology",
+      "pubDate": "2026 Nov 23",
+      "doi": "10.1002/jper.70226",
+      "abstractText": "BACKGROUND: Connective tissue graft (CTG) is considered the gold standard for treating gingival recessions, but it involves a second surgical site and increased patient morbidity. Solid platelet-rich fibrin (PRF) has emerged as an autologous alternative. This systematic review and meta-analysis aimed to compare the clinical efficacy of solid PRF versus CTG in root coverage procedures.\n\nMETHODS: Registered in PROSPERO (CRD420261336316), this review followed the PRISMA 2020 guidelines. Electronic searches were conducted in MEDLINE, Embase, Scopus, Web of Science, and the Cochrane Library up to February 2026. Randomized clinical trials (RCTs) comparing solid PRF and palatal CTG for Cairo RT1 recessions were included. The generic inverse variance method with random-effects meta-analyses evaluated recession height (RH) reduction, keratinized tissue width (KTW) gain, and gingival thickness (GT) gain.\n\nRESULTS: Twenty-four RCTs were included in the qualitative synthesis and 11 in the meta-analysis. Overall, CTG demonstrated statistically superior clinical outcomes compared with PRF for RH reduction (MD = 0.22 mm; p = 0.03), KTW gain (MD = 0.49 mm; p = 0.007), and GT gain (MD = 0.24 mm; p = 0.003). Subgroup analyses showed no significant differences between A-PRF and L-PRF. Conversely, qualitative assessments consistently indicated lower postoperative pain (VAS) and morbidity for the PRF group.\n\nCONCLUSION: Although CTG remains the most predictable approach for modifying the periodontal phenotype and gaining keratinized tissue, solid PRF represents a clinically viable alternative that may offer patient-centered benefits by avoiding palatal graft harvesting, particularly for patients with an adequate baseline periodontal phenotype.\n\nPLAIN LANGUAGE SUMMARY: Gum recession exposes part of the tooth root and may cause sensitivity, affect appearance, and make oral hygiene more difficult. Surgery can be used to cover exposed roots, and tissue taken from the roof of the mouth is considered one of the most reliable treatment options. However, this procedure requires a second surgical site, which may increase discomfort. Platelet-rich fibrin is a material prepared from the patient's own blood and has been proposed as a less invasive alternative. In this systematic review and meta-analysis, we compared studies evaluating these two approaches for treating gum recession. Both treatments improved the clinical condition, but tissue taken from the roof of the mouth generally produced slightly greater root coverage and greater increases in the amount and thickness of gum tissue. The difference in root coverage was small, whereas differences in gum tissue dimensions were more evident. These findings suggest that platelet-rich fibrin may be a useful alternative when avoiding a second surgical site is important, but tissue grafting remains the more predictable option when increasing the amount and thickness of gum tissue is a treatment priority.",
+      "summaryEn": "The connective tissue graft (CTG) is still the reference for treating gingival recession, but it comes with a price: a second surgical site on the palate and the pain that goes with it. Solid platelet-rich fibrin (PRF), prepared from the patient's own blood, has been proposed as a way to avoid that harvest. This updated review asks how much clinical result is given up in exchange.\n\nThe authors registered the protocol on PROSPERO and followed PRISMA 2020. They searched MEDLINE, Embase, Scopus, Web of Science and the Cochrane Library up to February 2026, including only randomized clinical trials (RCTs) that compared solid PRF with a palatal CTG for Cairo RT1 recessions, that is, without interproximal attachment loss. Random-effects meta-analyses assessed reduction in recession height (RH), gain in keratinized tissue width (KTW) and gain in gingival thickness (GT).\n\nTwenty-four RCTs entered the qualitative synthesis and 11 the meta-analysis. CTG performed better on all three clinical outcomes: RH reduction (mean difference 0.22 mm), KTW gain (0.49 mm) and GT gain (0.24 mm), all statistically significant. The differences are small in absolute terms, a fraction of a millimetre, but they all point the same way. Subgroup analyses found no difference between A-PRF and L-PRF. On the patient side, the qualitative evidence consistently reported less postoperative pain and morbidity with PRF.\n\nThe abstract does not report the certainty of the evidence or the heterogeneity across trials, and fewer than half of the included RCTs could be pooled. The results apply to RT1 recessions and should not be extended to deeper defects or to sites with interproximal loss.\n\nClinical relevance: the review confirms the CTG as the most predictable option when the goal is to change the phenotype, gaining keratinized tissue and thickness. Solid PRF gives slightly less coverage and less tissue, but spares the palate. For a patient with an adequate baseline phenotype who wants to avoid a second surgical site, it is a reasonable alternative to discuss; when thickening the tissue is the priority, the graft remains the first choice.",
+      "summaryIt": "L'innesto di tessuto connettivo (CTG) resta il riferimento nel trattamento delle recessioni gengivali, ma ha un costo: un secondo sito chirurgico sul palato e il dolore che ne consegue. La fibrina ricca di piastrine (PRF) in forma solida, ottenuta dal sangue del paziente, è stata proposta per evitare il prelievo. Questa revisione aggiornata chiede quanto risultato clinico si sacrifica in cambio.\n\nGli autori hanno registrato il protocollo su PROSPERO e seguito le linee PRISMA 2020. Hanno interrogato MEDLINE, Embase, Scopus, Web of Science e Cochrane Library fino a febbraio 2026, includendo solo studi clinici randomizzati (RCT) che confrontavano PRF solida e CTG palatale nelle recessioni RT1 di Cairo, cioè senza perdita di attacco interprossimale. Meta-analisi a effetti casuali hanno valutato la riduzione dell'altezza della recessione (RH), l'aumento dell'ampiezza di tessuto cheratinizzato (KTW) e l'aumento dello spessore gengivale (GT).\n\nVentiquattro RCT sono entrati nella sintesi qualitativa e 11 nella meta-analisi. Il CTG ha dato risultati migliori su tutti e tre gli esiti clinici: riduzione della recessione (differenza media 0,22 mm), aumento di tessuto cheratinizzato (0,49 mm) e di spessore gengivale (0,24 mm), tutti statisticamente significativi. In termini assoluti sono differenze piccole, frazioni di millimetro, ma vanno tutte nella stessa direzione. Le analisi per sottogruppi non hanno mostrato differenze tra A-PRF e L-PRF. Dal lato del paziente, le valutazioni qualitative hanno riportato in modo coerente meno dolore postoperatorio e minore morbilità con la PRF.\n\nL'abstract non riporta la certezza delle prove né l'eterogeneità tra gli studi, e meno della metà degli RCT inclusi è stata combinata in meta-analisi. I risultati valgono per le recessioni RT1 e non vanno estesi a difetti più profondi o a siti con perdita interprossimale.\n\nRilevanza clinica: la revisione conferma il CTG come l'opzione più prevedibile quando l'obiettivo è modificare il fenotipo, guadagnando tessuto cheratinizzato e spessore. La PRF solida offre un ricoprimento e un guadagno di tessuto un po' inferiori, ma risparmia il palato. In un paziente con fenotipo di partenza adeguato che vuole evitare un secondo sito chirurgico è un'alternativa ragionevole da discutere; quando ispessire i tessuti è la priorità, l'innesto resta la prima scelta.",
+      "tagsEn": [
+        "gingival recession",
+        "root coverage",
+        "connective tissue graft",
+        "platelet-rich fibrin",
+        "keratinized tissue",
+        "periodontal phenotype",
+        "systematic review",
+        "meta-analysis"
+      ],
+      "tagsIt": [
+        "recessione gengivale",
+        "ricoprimento radicolare",
+        "innesto di tessuto connettivo",
+        "fibrina ricca di piastrine",
+        "tessuto cheratinizzato",
+        "fenotipo parodontale",
+        "revisione sistematica",
+        "meta-analisi"
+      ],
+      "editorialTitleEn": "PRF or connective tissue graft on RT1 recessions: a little less tissue, a lot less pain",
+      "editorialTitleIt": "PRF o connettivo nelle recessioni RT1: un po' meno tessuto, molto meno dolore",
+      "takeawaysEn": [
+        "Across 11 pooled RCTs, CTG gave slightly better recession reduction (0.22 mm), keratinized tissue gain (0.49 mm) and gingival thickness gain (0.24 mm) than solid PRF.",
+        "Patients treated with PRF consistently reported less postoperative pain and morbidity, since no palatal harvest is needed.",
+        "No difference emerged between A-PRF and L-PRF; findings apply to Cairo RT1 recessions only."
+      ],
+      "takeawaysIt": [
+        "Negli 11 RCT combinati il CTG ha dato una riduzione della recessione (0,22 mm), un guadagno di tessuto cheratinizzato (0,49 mm) e di spessore gengivale (0,24 mm) leggermente superiori alla PRF solida.",
+        "Con la PRF i pazienti hanno riportato in modo coerente meno dolore e minore morbilità, perché non serve il prelievo palatale.",
+        "Nessuna differenza tra A-PRF e L-PRF; i risultati valgono solo per le recessioni RT1 di Cairo."
+      ],
+      "whyItMattersEn": "The choice is a trade-off the patient can share: the graft remains more predictable for changing the phenotype, while PRF is a reasonable option when the baseline phenotype is adequate and avoiding the palate matters.",
+      "whyItMattersIt": "La scelta è un compromesso da condividere con il paziente: l'innesto resta più prevedibile per modificare il fenotipo, mentre la PRF è un'opzione ragionevole quando il fenotipo di partenza è adeguato ed evitare il palato conta.",
+      "clinicalNoteIt": "Il connettivo innestato resta sempre al primo posto. Il PRF può essere un sostituto in alcuni casi? Ben venga. Ma selezioniamo i casi con accuratezza.",
+      "slug": "solid-platelet-rich-fibrin-versus-connective-tissue-graft-for-root-coverage-proc-43070345",
+      "fetchedAt": "2026-11-30T10:36:11.018881Z",
+      "url": "https://doi.org/10.1002/jper.70226"
+    },
     {
       "pmid": "43055193",
       "title": "Guided bone regeneration with polytetrafluoroethylene titanium-reinforced membrane, CAD/CAM semi-occlusive titanium mesh and CAD/CAM occlusive titanium foil in partially atrophic arches: A comparative randomised controlled trial with 3-year follow-up.",
